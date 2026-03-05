@@ -27,6 +27,16 @@ section::before{
     font-size: 48px;
 }
 
+.btn.button{
+    border: 2px solid black;
+    border-radius: 24px;
+}
+
+.btn.button:hover, .btn.button.active{
+    background-color: black;
+    color: white;
+}
+
 .btn{
     border: 2px solid black;
     padding: 5px 30px;
@@ -41,10 +51,17 @@ section::before{
 }
 
 .about-exp-item{
+    margin-top: 32px;
+}
+
+.about-exp-item-header{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    margin-top: 32px;
+}
+
+.about-exp-item-detail{
+    display: none;
 }
 
 @keyframes upDown {
