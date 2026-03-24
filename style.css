@@ -116,7 +116,7 @@ section::before{
 }
 
 #work-2:hover::after{
-    content: "Database Management";
+    content: "Kriptografi";
 }
 
 #work-3{
@@ -124,7 +124,7 @@ section::before{
 }
 
 #work-3:hover::after{
-    content: "Software Engineer";
+    content: "Database";
 }
 
 .contact{
@@ -148,12 +148,36 @@ section::before{
     .home img{
         width: 50%;
     }
+
+    .about::before{
+        margin-left: 5px;
+    }
+
+    .work::before{
+        margin-left: 5px;
+    }
+
+    .contact::before{
+        margin-left: 5px;
+    }
 }
 
 @media only screen and (max-width: 576px){
     section::before{
         left: -10px;
         font-size: 64px;
+    }
+
+    .about::before{
+        margin-left: 20px;
+    }
+
+    .work::before{
+        margin-left: 20px;
+    }
+
+    .contact::before{
+        margin-left: 20px;
     }
 }
 
